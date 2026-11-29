@@ -56,7 +56,7 @@ I learn by building, troubleshooting, and documenting real projects.
 
 Containerized Node.js API built with Docker and tested on AWS ECS, with operational notes and troubleshooting steps.
 
-[Explore repository](https://github.com/RoaDevOps/nimbusops)
+[Explore repository](https://github.com/RoaDevOps/linux-diag-playground)
 
 ### ☁️ AWS & DevOps Labs
 
