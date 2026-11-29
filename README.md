@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1200&color=39FF14&center=true&vCenter=true&width=900&lines=roa%40ubuntu%3A~%24+whoami;Roanger+Ochoa;IT+Support+%7C+Linux+SysAdmin;AWS+Cloud+Enthusiast;Learning+by+Building+%F0%9F%90%A7" alt="Terminal animation"/>
@@ -10,7 +9,7 @@
 📍 Mexico City, Mexico 🇲🇽 | 🇻🇪 Venezuela
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roadevops)
-[![Portfolio](https://img.shields.io/badge/DevXter-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://devxter.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/DevXter-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://www.devxter.com/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ochoaponte.r.e@gmail.com)
 
 </div>
@@ -23,13 +22,13 @@
 roa@ubuntu:~$ cat about-me.txt
 ```
 
-I'm an IT Support Technician with hands-on experience in troubleshooting, networking, databases, and web infrastructure.
+I'm an IT Support & Infrastructure specialist with hands-on experience in Tier 2 troubleshooting, networking, databases, and web infrastructure.
 
-My background includes technical support in telecommunications, freelance IT support for restaurant operations, and maintenance of a production institutional website.
+My background includes technical support in telecommunications, freelance IT support for restaurant operations, and maintenance of production web infrastructure.
 
 I learn by building, troubleshooting, and documenting real projects.
 
-**Current goal:** Grow into a Linux System Administrator / Cloud Server Administrator role.
+**Current goal:** Technical Support Engineer II / IT Infrastructure & Operations, growing toward Linux System Administration and Cloud Engineering.
 
 ## 🛠️ ~/tech-stack
 
@@ -45,13 +44,19 @@ I learn by building, troubleshooting, and documenting real projects.
 
 **Databases:** PostgreSQL, SQL, relational database design
 
-**Cloud:** AWS IAM, EC2, S3, Lambda, API Gateway, DynamoDB, CloudWatch
+**Cloud:** AWS IAM, EC2, ECS, S3, Lambda, API Gateway, DynamoDB, CloudWatch
 
-**Tools:** Git, GitHub, Bash, Docker, Vercel, Freshdesk
+**Tools:** Git, GitHub, Bash, Docker, Nginx, Freshdesk
 
 ---
 
 ## 🚀 ~/featured-projects
+
+### 📦 NimbusOps
+
+Containerized Node.js API built with Docker and tested on AWS ECS, with operational notes and troubleshooting steps.
+
+[Explore repository](https://github.com/RoaDevOps/nimbusops)
 
 ### ☁️ AWS & DevOps Labs
 
@@ -63,19 +68,7 @@ Practical exercises covering Linux administration, AWS, Git, networking and auto
 
 Digital solutions project with a lead capture workflow using AWS API Gateway, Lambda and DynamoDB.
 
-[Explore DevXter](https://github.com/RoaDevOps/devxter) · [Live website](https://devxter.vercel.app/)
-
-### 🗄️ PostgreSQL Administration Practice
-
-Relational database practice on Linux: customers, orders, primary and foreign keys, SQL JOINs, and troubleshooting an out-of-sync sequence using `pg_get_serial_sequence()` and `setval()`.
-
-*Repository link to be added after renaming.*
-
-### 🎨 NUVÉA Website
-
-Responsive website built with HTML, CSS and JavaScript, deployed with Vercel.
-
-*Repository currently private.*
+[Live website](https://www.devxter.com/)
 
 ---
 
@@ -109,7 +102,7 @@ Responsive website built with HTML, CSS and JavaScript, deployed with Vercel.
 
 - 📧 [ochoaponte.r.e@gmail.com](mailto:ochoaponte.r.e@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/roadevops)
-- 🌐 [DevXter](https://devxter.vercel.app/)
+- 🌐 [DevXter](https://www.devxter.com/)
 
 <div align="center">
 
