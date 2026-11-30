@@ -52,9 +52,9 @@ I learn by building, troubleshooting, and documenting real projects.
 
 ## 🚀 ~/featured-projects
 
-### 📦 NimbusOps
+### 🐧 Linux Diag Playground
 
-Containerized Node.js API built with Docker and tested on AWS ECS, with operational notes and troubleshooting steps.
+Practice workspace for Linux system diagnostics, resource snapshots (`top`), and Node.js/Express troubleshooting exercises.
 
 [Explore repository](https://github.com/RoaDevOps/linux-diag-playground)
 
